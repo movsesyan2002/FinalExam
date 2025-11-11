@@ -1,0 +1,12 @@
+/home/davit/Desktop/Backend/Shippment/TrackingServiceCore/bin/Debug/net8.0/TrackingServiceCore.deps.json
+/home/davit/Desktop/Backend/Shippment/TrackingServiceCore/bin/Debug/net8.0/TrackingServiceCore.dll
+/home/davit/Desktop/Backend/Shippment/TrackingServiceCore/bin/Debug/net8.0/TrackingServiceCore.pdb
+/home/davit/Desktop/Backend/Shippment/TrackingServiceCore/obj/Debug/net8.0/TrackingServiceCore.GeneratedMSBuildEditorConfig.editorconfig
+/home/davit/Desktop/Backend/Shippment/TrackingServiceCore/obj/Debug/net8.0/TrackingServiceCore.AssemblyInfoInputs.cache
+/home/davit/Desktop/Backend/Shippment/TrackingServiceCore/obj/Debug/net8.0/TrackingServiceCore.AssemblyInfo.cs
+/home/davit/Desktop/Backend/Shippment/TrackingServiceCore/obj/Debug/net8.0/TrackingServiceCore.csproj.CoreCompileInputs.cache
+/home/davit/Desktop/Backend/Shippment/TrackingServiceCore/obj/Debug/net8.0/TrackingServiceCore.sourcelink.json
+/home/davit/Desktop/Backend/Shippment/TrackingServiceCore/obj/Debug/net8.0/TrackingServiceCore.dll
+/home/davit/Desktop/Backend/Shippment/TrackingServiceCore/obj/Debug/net8.0/refint/TrackingServiceCore.dll
+/home/davit/Desktop/Backend/Shippment/TrackingServiceCore/obj/Debug/net8.0/TrackingServiceCore.pdb
+/home/davit/Desktop/Backend/Shippment/TrackingServiceCore/obj/Debug/net8.0/ref/TrackingServiceCore.dll
